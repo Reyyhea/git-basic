@@ -1,1 +1,0 @@
-echo selamat pagi
